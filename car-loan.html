@@ -1,0 +1,13 @@
+<!DOCTYPE html><html><head><title>Car Loan Calculator</title><link rel='stylesheet' href='css/style.css'></head><body><header><h1>Car Loan Calculator</h1></header><div class='container'><div class='card'>
+<label>Car Price</label><input id='price' type='number'>
+<label>Down Payment</label><input id='down' type='number'>
+<label>Interest Rate (%)</label><input id='rate' type='number'>
+<label>Term (Years)</label><input id='years' type='number'>
+<button onclick='calc()'>Calculate</button><div id='r' class='result'></div>
+<script>
+function calc(){
+let P=(+price.value)-(+down.value), n=(+years.value)*12, i=(+rate.value)/100/12;
+let m=P*i/(1-Math.pow(1+i,-n));
+r.innerText='Estimated Monthly Payment: AED '+m.toFixed(2);
+}
+</script></div><a class='btn' href='index.html'>Back</a></div></body></html>

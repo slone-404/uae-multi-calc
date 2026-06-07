@@ -1,0 +1,7 @@
+<!DOCTYPE html><html><head><title>Rent Affordability Calculator</title><link rel='stylesheet' href='css/style.css'></head><body><header><h1>Rent Affordability Calculator</h1></header><div class='container'><div class='card'>
+<label>Monthly Salary</label><input id='salary' type='number'>
+<label>Monthly Debt</label><input id='debt' type='number' value='0'>
+<button onclick='calc()'>Calculate</button><div id='r' class='result'></div>
+<script>
+function calc(){let disposable=(+salary.value)-(+debt.value); let rent=disposable*0.35; r.innerText='Recommended Monthly Rent: AED '+rent.toFixed(2);}
+</script></div><a class='btn' href='index.html'>Back</a></div></body></html>

@@ -1,0 +1,6 @@
+<!DOCTYPE html><html><head><title>Salary Calculator</title><link rel='stylesheet' href='css/style.css'></head><body><header><h1>Salary Calculator</h1></header><div class='container'><div class='card'>
+<label>Monthly Salary</label><input id='salary' type='number'>
+<button onclick='calc()'>Calculate</button><div id='r' class='result'></div>
+<script>
+function calc(){let s=+salary.value; r.innerText=`Annual: AED ${(s*12).toFixed(2)} | Daily: AED ${(s*12/365).toFixed(2)} | Hourly: AED ${(s*12/2080).toFixed(2)}`;}
+</script></div><a class='btn' href='index.html'>Back</a></div></body></html>
